@@ -1,14 +1,10 @@
-"__pycache__/" 
-"*.pyc" 
-"account.json" 
-"*.epub" 
-"*.txt" 
-"chapter*.html" 
-"test_*.py" 
-"__pycache__/" 
-"*.pyc"  "account.json" 
-".trae/" 
-"*.epub" 
-"*.txt" 
-"chapter*.html" 
-"test_*.py" 
+__pycache__/ 
+*.pyc 
+bili_novel_packer-master/ 
+downloads/ 
+account.json 
+*.epub 
+*.txt 
+chapter*.html 
+test_*.py 
+.trae/ 
