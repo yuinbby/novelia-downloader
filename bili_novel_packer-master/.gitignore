@@ -1,0 +1,10 @@
+# Files and directories created by pub.
+.dart_tool/
+.packages
+.idea/
+
+# Conventional directory for build output.
+build/
+pubspec.lock
+
+bili_novel.log
